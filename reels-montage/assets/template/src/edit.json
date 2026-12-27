@@ -1,0 +1,7 @@
+{"fps": 30, "width": 1080, "height": 1920,
+ "source": {"file": "source.mp4", "width": 1080, "height": 1920, "duration": 1},
+ "cuts": [], "words": [], "focus": [{"t": 0, "x": 0.5, "y": 0.38}], "graphics": [],
+ "punch": 1.14,
+ "captions": {"show": true, "style": "plain", "font": "plex", "size": 84, "color": "#FFFFFF", "accent": "#FFC83D", "y": 0.7, "perPage": 3},
+ "theme": {"ground": "#1D1728", "raised": "#372C4B", "text": "#FFFFFF", "quiet": "#B9AECB", "accent": "#FFC83D"},
+ "sfx": {"volume": 0.25}}

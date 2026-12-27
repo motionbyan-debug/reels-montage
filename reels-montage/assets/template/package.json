@@ -1,0 +1,24 @@
+{
+  "name": "reel",
+  "private": true,
+  "type": "module",
+  "scripts": {"check": "tsc --noEmit", "editor": "node scripts/editor.mjs", "render": "node scripts/render.mjs"},
+  "dependencies": {
+    "@fontsource/cairo": "^5.0.0",
+    "@fontsource/ibm-plex-sans-arabic": "^5.0.0",
+    "@fontsource/tajawal": "^5.0.0",
+    "@remotion/bundler": "4.0.551",
+    "@remotion/media": "4.0.551",
+    "@remotion/player": "4.0.551",
+    "@remotion/renderer": "4.0.551",
+    "@tensorflow/tfjs": "4.22.0",
+    "@tensorflow/tfjs-backend-wasm": "4.22.0",
+    "@vladmandic/face-api": "1.7.15",
+    "esbuild": "^0.28.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.551",
+    "sherpa-onnx-node": "2.0.4"
+  },
+  "devDependencies": {"@types/react": "^19.0.0", "@types/react-dom": "^19.0.0", "typescript": "^5.6.0"}
+}
